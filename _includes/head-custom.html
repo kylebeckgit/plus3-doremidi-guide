@@ -1,4 +1,6 @@
 <style>
+  @font-face{font-family:Figtree;src:url(/fonts/figtree/figtree-latin-wght-normal.woff2) format("woff2-variations");font-weight:300 900;font-display:swap}
+
   /* Theme Variables - Permanent Dark Mode */
   :root {
     --bg-color: #1e1e1e;
@@ -10,8 +12,8 @@
     --header-border: #022c22;
     --code-bg: #111111;
     --border-color: #333333;
-    --font-heading: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-heading: Figtree, "Helvetica Neue", Arial, sans-serif;
+    --font-body: Figtree, "Helvetica Neue", Arial, sans-serif;
   }
 
   /* Hide DEFAULT Theme Sidebar/Header (Bio, Name, Github Link) */
@@ -340,6 +342,7 @@
 
   /* Sidebar Navigation V2 */
   #sidebar {
+    box-sizing: border-box;
     position: fixed;
     top: 0;
     left: 0;
@@ -468,9 +471,7 @@
   }
 
   .nav-section-title {
-    text-transform: uppercase;
-    font-size: 0.75rem;
-    letter-spacing: 0.05em;
+    font-size: 0.85rem;
     color: var(--text-color);
     opacity: 0.5;
     margin-bottom: 0.5rem;
@@ -513,7 +514,7 @@
 
       
         <a href="/" class="sidebar-logo-link">
-            <img src="/assets/images/sidebar-logo.png" alt="Home" class="sidebar-logo">
+            <img src="/assets/images/mark-on-dark.svg" alt="Home" class="sidebar-logo">
         </a>
         
         <div class="nav-section">
@@ -528,7 +529,7 @@
           <a href="/plus3-doremidi-guide/" class="nav-link">
             <span class="nav-link-text">Guides</span>
           </a>
-          <a href="/tonverk-presets/" class="nav-link">
+          <a href="/library/tonverk-presets/" class="nav-link">
             <span class="nav-link-text">Presets</span>
           </a>
           
@@ -537,11 +538,8 @@
 
         <div class="nav-section">
           <div class="nav-section-title">Tools</div>
-           <a href="/z3-webgpu.html" class="nav-link">
+           <a href="/labs/modal-generator/" class="nav-link">
             <span class="nav-link-text">Modal Generator (Zebra 3)</span>
-          </a>
-          <a href="/uhm-generator.html" class="nav-link">
-            <span class="nav-link-text">UHM Generator (Hive 2)</span>
           </a>
           
           <a href="/contact/" class="nav-link">
