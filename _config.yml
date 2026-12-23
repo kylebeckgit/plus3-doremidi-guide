@@ -1,3 +1,5 @@
-theme: jekyll-theme-slate
 title: Endorphin.es Plus 3 + DOREMIDI MPC-10 Guide
 description: A configuration guide for using the Endorphin.es Plus 3 with the DOREMIDI MPC-10.
+markdown: kramdown
+url: https://kyle-beck.com
+baseurl: /plus3-doremidi-guide
