@@ -3,17 +3,19 @@
 layout: default
 title: Endorphin.es Plus 3 + DOREMIDI MPC-10
 ---
-**Some background on why I bought the DOREMIDI for anyone who is considering going down the same path**:
+**Some background on why I bought the [DOREMIDI](https://www.amazon.com/dp/B0BZ87CVJ7?tag=kylebeck-20) for anyone who is considering going down the same path**:
 
-I already had a PLUS 3 to use with my hardware that has expression inputs (Analog Heat+FX and Osmose in my case). I loved the form factor and the hardware feels great. I didn’t have a portable hardware solution to control my software synthesizers (or other hardware that acecpts midi but not expression) in the same way, so I wanted to see if there was a solution out there to bridge this gap and let me use the PLUS 3 with more stuff. The DOREMIDI got a shout out on one of Looppop’s youtube videos & I couldn’t find much else on the market that did what it did at a low pricepoint. One challenge is I didn’t see any real world experiences of people setting up the PLUS 3 with DOREMIDI and what that process looked like, so I knew there would likely be some kinks getting things set up (sure enough, it took a good little chunk of time to get it working). 
+I already had a [PLUS 3](https://www.amazon.com/dp/B0DLKCYKBR?tag=kylebeck-20) to use with my hardware that has expression inputs (Analog Heat+FX and Osmose in my case). I loved the form factor and the hardware feels great. I didn’t have a portable hardware solution to control my software synthesizers (or other hardware that acecpts midi but not expression) in the same way, so I wanted to see if there was a solution out there to bridge this gap and let me use the PLUS 3 with more stuff. The DOREMIDI got a shout out on one of Looppop’s youtube videos & I couldn’t find much else on the market that did what it did at a low pricepoint. One challenge is I didn’t see any real world experiences of people setting up the PLUS 3 with DOREMIDI and what that process looked like, so I knew there would likely be some kinks getting things set up (sure enough, it took a good little chunk of time to get it working). 
 
 **Does the DOREMIDI work for my intended goal?**: it is working well! I’m enjoying the greatly expanded uses of my PLUS 3 as a hardware controller for soft synths, though I’ve yet to try it with my other hardware so I cant vouch for the MIDI output capabilities yet (to date I’ve only used it exclusively for MIDI over USB)
 
-So how did I get it set up? See below. 
+So how did I get it set up? See below.
+
+As an Amazon Associate I earn from qualifying purchases.
 
 ### Configuration Guide 
 
-This guide explains the exact configuration I use to make the **Endorphin.es Plus 3** pedal work with the **DOREMIDI MPC-10**. 
+This guide explains the exact configuration I use to make the **[Endorphin.es Plus 3](https://www.amazon.com/dp/B0DLKCYKBR?tag=kylebeck-20)** pedal work with the **[DOREMIDI MPC-10](https://www.amazon.com/dp/B0BZ87CVJ7?tag=kylebeck-20)**. 
 
 My end goal was being able to use the PLUS 3’s expression and sustain outputs with software synthesizers. Following these steps I was able to get it to work perfectly. 
 My wiring setup: 
@@ -74,4 +76,6 @@ Use this for toggling on and off. The on position will hold the maximum midi val
 This will get you to the point where the fader is a smooth increase / decrease, and the momentary button is a maximum value on / off toggle. You can customize things like the CC number, midi channel, min / max values etc. until your heart is content, maybe you even want to change the behavior so it works less like the PLUS 3 does in the hardware world with expression inputs. 
 
 Thanks for reading! I hope this was helpful for anyone who was struggling getting the PLUS 3 working in their software. If you have any questions or run into issues I *might* be able to help given I struggled through some challenges myself getting everything operational.
+
+As an Amazon Associate I earn from qualifying purchases.
 
